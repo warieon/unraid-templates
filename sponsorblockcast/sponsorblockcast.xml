@@ -18,7 +18,7 @@ You MUST set this container to use the Host network.&#xD;
   <Category>Tools:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://cdn-icons-png.flaticon.com/512/5968/5968787.png</Icon>
+  <Icon>https://raw.githubusercontent.com/warieon/unraid-templates/master/images/sponsorblockcast-icon.png</Icon>
   <ExtraParams/>
   <Config Name="SBCPOLLINTERVAL" Target="SBCPOLLINTERVAL" Default="1" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">1</Config>
   <Config Name="SBCSCANINTERVAL" Target="SBCSCANINTERVAL" Default="300" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">3000</Config>
